@@ -14,6 +14,9 @@ This is a simple tutorial how to stake your current submission directly via Ethe
 * in other browser tab/window open the [Numeraire Contract Code](https://etherscan.io/address/numeraire.eth#code)
 * in MyEtherWallet window, type the NMR contract address into the *Contract Address* field (it should be `0x1776e1F26f98b1A5dF9cD347953a26dd3Cb46671`)
 * from the *Contract Code* in the other window, find the *Contract ABI* source (in the *Contract Source* tab) and copy the whole content (the large JSON string) to the clipboard
+
+![copy contract ABI](images/contract-abi.png "Copy Contract ABI")
+
 * go to your MyEtherWallet window and paste the whole string to the *ABI / JSON Interface* field
 * press the **Access** button
 
