@@ -1,4 +1,4 @@
-This is a simple tutorial how to stake your current submission directly via Ethereum blockchain using [MyEtherWallet](https://www.myetherwallet.com).
+This is a simple tutorial how to stake your current submission directly via Ethereum blockchain using https://www.myetherwallet.com.
 
 # Prerequisities
 
