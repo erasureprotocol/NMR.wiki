@@ -1,34 +1,29 @@
 This is a simple tutorial how to stake your current submission directly via Ethereum blockchain using `https://www.myetherwallet.com`.
 
-# Prerequisities
+### Prerequisites
 
-* please make sure you have read the [Rules](https://numer.ai/rules), especially the sections *Stake NMR* and *Stake NMR With Custom Ethereum Address*
-* make sure you work with the legit [MyEtherWallet](https://www.myetherwallet.com) site and not with some scam site by double checking the URL and the certificate
-* your ETH wallet **must hold enough NMR** tokens to stake and **enough ETH** to cover transaction fees (gas spent); typical transaction will cost about 0.001 ETH; so something like 0.1 ETH is more than enough for long time
-* make sure you find out your actual wallet address (you can use *View Wallet Info* to open your wallet, find out your balances and your wallet address)
-* make sure you add your wallet address to your *Personal Addresses* list in [Balances](https://numer.ai/balances) of the numer.ai website while logged into an account you want to stake for; double check that the address is listed there before doing anything; failing on this step will cause your stake to be invalid
+* Read the *Stake NMR* and *Stake NMR With Custom Ethereum Address* in [Rules](https://numer.ai/rules) to learn more about staking
+* Always check the URL of MyEtherWallet to ensure it is not a scam website
+* Your ETH wallet must hold enough NMR tokens to stake and enough ETH to cover transaction fees (gas spent).  Typical transaction cost is ~0.001 ETH.
 
-# Steps
+### Steps
 
-* open [MyEtherWallet - Contracts](https://www.myetherwallet.com/#contracts) in your browser
-* in other browser tab/window open the [Numeraire Contract Code](https://etherscan.io/address/numeraire.eth#code)
-* in MyEtherWallet window, type the NMR contract address into the *Contract Address* field (it should be `0x1776e1F26f98b1A5dF9cD347953a26dd3Cb46671`)
-* from the *Contract Code* in the other window, find the *Contract ABI* source (in the *Contract Source* tab) and copy the whole content (the large JSON string) to the clipboard
+* In MyEtherWallet, click View Wallet Info find your wallet address.  
+* Log into your numer.ai account.  Go to [Balances](https://numer.ai/balances).  Add your wallet address under Personal Addresses.  Double check that it is listed here.  If it isn't your stake will be invalid.
+* Go to the Contracts tab in MyEtherWallet.  Paste in the Contract Address `0x1776e1F26f98b1A5dF9cD347953a26dd3Cb46671`
+* In another tab, open the [Numeraire Contract Code](https://etherscan.io/address/numeraire.eth#code).  Copy the Contract ABI code.  Paste it into the MyEtherWallet Contract Source tab.  
 
 ![copy contract ABI](images/contract-abi.png "Copy Contract ABI")
 
-* go to your MyEtherWallet window and paste the whole string to the *ABI / JSON Interface* field
-* press the **Access** button
+* Press the Access button.
 
 ![selecting the contract](images/w1.png "Selecting the contract")
 
-* it will now diplay additional controls; you can now select a function of the contract to invoke and fill its arguments
-* in the method list select the `stake` function
-* now you can fill the arguments:
-  * `_value` - how many NMR would you like to stake; it should be your value multiplied by 1000000000000000000 (1e18), so to stake 15 NMR put `15000000000000000000` - or better - put `15e18` (exponential notation); to put 15.24 NMR put `1524e16`; obviously you cannot stake more than your NMR balance; there is no minimum to stake
-  * `_tag` - put your numer.ai username here (in lowercase); make no mistake
-  * `_tournamentID` - always set to 1
-  * `_roundID` - put the current round number here (it is usually displayed at the top of the numer.ai website if you are logged in, together with *Days Remaining* counter)
+* You can now see functions of the contract to invoke.  Select the `stake` function.  The arguments should be:
+  * `_value` - How many NMR would you want to stake.  It should be your value multiplied by `1000000000000000000` (1e18), so to stake 15 NMR put `15000000000000000000`, or `15e18`.  
+  * `_tag` - Put your numer.ai username here in lowercase.
+  * `_tournamentID` - Always set to 1.
+  * `_roundID` - Put the current round number here.  You can find it at the top of the numer.ai website if you are logged in, next to the Days Remaining counter.
   * `_confidence` - put your confidence here; multiply your value by 1000 (it has 3 decimals); so 0.08 will be set as `80`
 
 ![filling arguments in](images/w2.png "Filling arguments in")
@@ -43,9 +38,7 @@ This is a simple tutorial how to stake your current submission directly via Ethe
 * watch your transaction (a link to EtherScan will be presented to you few seconds after you confirm)
 * [Successful Stake Transaction Example](https://etherscan.io/tx/0xb8786a2b4da4a13ffa551d26b0060c39a739f8b08b36c6b16d948b33ad1a64b5)
 
-Happy staking!
-
-# Important Remarks
+### Notes
 
 * do not mix direct, on-blockchain staking with staking at the website within the same round; **it won't work!**
 * do not stake too late in the round; the stake transaction must be broadcasted to the network and confirmed on the blockchain with the timestamp belonging to the round you stake for and this can take few minutes; if you attempt the stake too late, it will be refused and the transaction will look like this: [Failed Stake Example](https://etherscan.io/tx/0xccc14504183761debfb0399450532077559adabc704cd970b1a9dbc81d41bf86) - notice the *Bad Instruction* error
