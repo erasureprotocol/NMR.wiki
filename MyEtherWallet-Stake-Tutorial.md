@@ -8,10 +8,10 @@ This is a simple tutorial how to stake your current submission directly via Ethe
 
 ### Steps
 
-* In MyEtherWallet, click View Wallet Info find your wallet address.  
-* Log into your numer.ai account.  Go to [Balances](https://numer.ai/balances).  Add your wallet address under Personal Addresses.  Double check that it is listed here.  If it isn't your stake will be invalid.
+* In MyEtherWallet, click **View Wallet Info** to find your wallet address.  
+* In another tab, log into your numer.ai account.  Go to [Balances](https://numer.ai/balances).  Add your wallet address under Personal Addresses.  Double check that it is listed here.  If it isn't listed, your stake will be invalid.
 * Go to the Contracts tab in MyEtherWallet.  Paste in the Contract Address `0x1776e1F26f98b1A5dF9cD347953a26dd3Cb46671`
-* In another tab, open the [Numeraire Contract Code](https://etherscan.io/address/numeraire.eth#code).  Copy the Contract ABI code.  Paste it into the MyEtherWallet Contract Source tab.  
+* In another tab, open the [Numeraire Contract Code](https://etherscan.io/address/numeraire.eth#code).  Copy the **Contract ABI** code.  Paste it into the MyEtherWallet **Contract Source** tab.  
 
 ![copy contract ABI](images/contract-abi.png "Copy Contract ABI")
 
@@ -28,17 +28,17 @@ This is a simple tutorial how to stake your current submission directly via Ethe
 
 ![filling arguments in](images/w2.png "Filling arguments in")
 
-* unlock your wallet and press the **WRITE** button
-* you will get the **Warning** pop-up, where you can fill *Amount to send* (leave it zero) and change the prefilled *Gas Limit* (leave what is prefilled there, it should be fine)
-* press the **Generate Transaction** button
+* Unlock your wallet and press the **WRITE** button.
+* You will get a **Warning** pop-up.  Leave the *Amount to send* as 0.  Also leave the pre-filled *Gas Limit*.
+* Press the **Generate Transaction** button.
 
 ![generate transaction](images/w3.png "Generate Transaction")
 
-* confirm the broadcast by pressing **Yes, I am sure! Make transaction.** button or panic and press the **No, get me out of here button!**
-* watch your transaction (a link to EtherScan will be presented to you few seconds after you confirm)
+* Confirm the broadcast by pressing **Yes, I am sure! Make transaction.**
+* Watch your transaction.  A link to EtherScan will be presented to you few seconds after you confirm.
 * [Successful Stake Transaction Example](https://etherscan.io/tx/0xb8786a2b4da4a13ffa551d26b0060c39a739f8b08b36c6b16d948b33ad1a64b5)
 
 ### Notes
 
-* do not mix direct, on-blockchain staking with staking at the website within the same round; **it won't work!**
-* do not stake too late in the round; the stake transaction must be broadcasted to the network and confirmed on the blockchain with the timestamp belonging to the round you stake for and this can take few minutes; if you attempt the stake too late, it will be refused and the transaction will look like this: [Failed Stake Example](https://etherscan.io/tx/0xccc14504183761debfb0399450532077559adabc704cd970b1a9dbc81d41bf86) - notice the *Bad Instruction* error
+* Do not mix direct, on-blockchain staking with staking at the website within the same round.  It won't work.  
+* Do not stake too late in the round.  The stake transaction must be confirmed on the blockchain with the timestamp belonging to the round you stake.  Transactions confirmation usually takes several minutes. If you attempt the stake too late, it will be refused and the transaction will look like this: [Failed Stake Example](https://etherscan.io/tx/0xccc14504183761debfb0399450532077559adabc704cd970b1a9dbc81d41bf86) - notice the *Bad Instruction* error
